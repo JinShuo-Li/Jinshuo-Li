@@ -6,9 +6,8 @@
 ### 👨‍💻 About Me
 
 * 🎓 Sophomore in **IEEE Honor Class**, **Shanghai Jiao Tong University**.
-* 🔭 Interested in **machine learning**, **computer vision**, and broader areas of **computer science**.
+* 🔭 Interested in **Computer Vision**, and **Embodied Intelligence**.
 * 💬 Open to discussions on technology, research ideas, and potential collaborations.
-
 
 ### 📫 Contact
 
