@@ -11,5 +11,5 @@
 
 ### 📫 Contact
 
-* **Email**: [ljs_2025@sjtu.edu.cn](mailto:ljs_2025@sjtu.edu.cn)
+* **Email**: [jinshuo_li@hotmail.com](mailto:jinshuo_li@hotmail.com)
 * **Blog**: [jinshuo-li.github.io](https://jinshuo-li.github.io/)
